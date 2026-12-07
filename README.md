@@ -8,15 +8,9 @@
 
 ## About
 
-I work primarily on backend software and application development.
+I build software, explore systems, and spend an unreasonable amount of time thinking about how things work.
+I'm primarily interested in backend engineering, distributed systems, and building software that solves real problems. Most of my work revolves around Kotlin, Java, and TypeScript, with Go slowly finding its way into the picture.
 
-My primary programming languages are Kotlin and Java. I also work with TypeScript and JavaScript, and I'm currently exploring Go.
+My journey into software wasn't entirely conventional. Before writing application code, I spent time working with network infrastructure, fibre deployments, and ISP operations. That experience gave me an appreciation for the systems and infrastructure that make everything else possible.
 
-Previously, I worked in network infrastructure, including OSP fibre deployment and ISP field operations.
-
-## Technical Stack
-
-- **Languages:** Kotlin, Java, TypeScript, JavaScript, Go
-- **Backend:** Spring Boot, Ktor
-- **Databases:** PostgreSQL, MySQL, MongoDB
-- **Infrastructure & Tooling:** Docker, Podman, GitHub Actions
+Beyond the code, I'm interested in understanding technology at a deeper level, not just making things work, but understanding why they work.
