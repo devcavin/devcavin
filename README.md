@@ -1,7 +1,7 @@
 <p align="center">
   <strong>CAVIN</strong>
   <br/>
-  Software Developer
+  Software Engineer
 </p>
 
 ---
